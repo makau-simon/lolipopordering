@@ -94,7 +94,12 @@ form .form_container p {
   text-transform: uppercase;
 }
 footer {
-  padding: 5px;
+  padding: 6px;
   background: #fbf6d7;
   font-family: sans-serif;
+}
+footer h3{
+  font-family: sans-serif;
+  color: #555;
+  text-transform: uppercase;
 }
