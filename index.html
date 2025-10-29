@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lollipop Ordering Website</title>
+  </head>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <div class="main_container">
+      <img src="lollipop_02.png" alt="ffa600" />
+    </div>
+    <p class="payment">Payment on delivery</p>
+    <div class="form_container">
+      <form action="https://formspree.io/f/xanljwky" method="post" id="form">
+        <div class="inputs_container">
+          <label for="customer_name">Customer name</label>
+          <input type="text" id="customer_name" name="Customer Name"/>
+        </div>
+        <div class="inputs_container">
+          <label for="hostel_name">Hostel name</label>
+          <select id="hostel_name" name="Hostel Name">
+            <option value="Block A">Block A</option>
+            <option value="Block B">Block B</option>
+            <option value="Block C">Block C</option>
+            <option value="Block D">Block D</option>
+            <option value="Block E">Block E</option>
+            <option value="Block F">Block F</option>
+            <option value="Mekatilili">Mekatilili</option>
+            <option value="Mwangeka">Mwangeka</option>
+          </select>
+        </div>
+        <div class="inputs_container">
+          <label for="room_number">Room number</label>
+          <input type="number" id="room_number" name="Room Number"/>
+        </div>
+        <div class="inputs_container">
+          <label for="phone_number">Phone number</label>
+          <input type="tel" id="phone_number" name="Phone Number"/>
+        </div>
+        <div class="inputs_container">
+          <label for="number_of_sweets"></label>Number of sweets
+          <input type="number" id="number_of_sweets" name="number of sweets"/>
+        </div>
+        <button id="submit_order_btn">Place Order</button>
+      </form>
+    </div>
+    <footer>
+        <h3>contact</h3>
+        <p> Phone number +2547568905645</p>
+        <p>Email fakeemail@gmail.com</p>
+        <p>&copy; Copyright 2025</p>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
