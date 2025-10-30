@@ -16,8 +16,8 @@ body {
   margin: 0 auto;
 }
 .main_container img {
-  width: 100%;
-  height: 300px;
+  width: 80%;
+  height: auto;
   object-fit: cover;
   z-index: -2;
 }
@@ -47,36 +47,39 @@ body {
 }
 .form_container .inputs_container label {
   text-transform: capitalize;
-  color: #111;
-  font-weight: 600;
+  color: #444;
+  font-weight: 400;
+  font-size: 20px;
+  font-family: casual;
 }
 
 .form_container .inputs_container input {
-  width: 200px;
-  padding: 6px;
-  border: 1px solid #ccc;
-  border-radius: 2px;
+  width: 250px;
+  padding: 10px;
+  border: 1.5px solid orange;
+  border-radius: 5px;
+  outline: none;
+  font-size: 18px;
 }
 .form_container .inputs_container select {
-  width: 200px;
-  padding: 6px;
-  border: 1px solid #ccc;
-  border-radius: 2px;
-}
-.form_container .inputs_container select:active {
-  outline: 1px solid #ffa600;
-}
-.form_container .inputs_container input:active {
-  outline: 1px solid #ffa600;
+  width: 260px;
+  padding: 10px;
+  border: 1.5px solid orange;
+  border-radius: 5px;
+  outline: none;
+  background: none;
+  font-size: 18px;
 }
 form button {
-  width: 80%;
-  padding: 10px;
+  width: 60%;
+  padding: 15px;
   border: none;
   outline: none;
   color: #fff;
   font-weight: 700;
   background: #53b89a;
+  font-size: 17px;
+  border-radius:2px;
 }
 form button:active {
   opacity: 0.6;
@@ -90,16 +93,6 @@ form .form_container p {
   margin: 10px auto;
   color: #cc1d4b;
   text-align: center;
-  font-family: sans-serif;
-  text-transform: uppercase;
-}
-footer {
-  padding: 6px;
-  background: #fbf6d7;
-  font-family: sans-serif;
-}
-footer h3{
-  font-family: sans-serif;
-  color: #555;
+  font-family: casual;
   text-transform: uppercase;
 }
