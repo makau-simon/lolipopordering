@@ -15,11 +15,11 @@
       <form action="https://formspree.io/f/xanljwky" method="post" id="form">
         <div class="inputs_container">
           <label for="customer_name">Customer name</label>
-          <input type="text" id="customer_name" name="Customer Name"/>
+          <input type="text" id="customer_name" name="Customer Name" required/>
         </div>
         <div class="inputs_container">
           <label for="hostel_name">Hostel name</label>
-          <select id="hostel_name" name="Hostel Name">
+          <select id="hostel_name" name="Hostel Name" required>
             <option value="Block A">Block A</option>
             <option value="Block B">Block B</option>
             <option value="Block C">Block C</option>
@@ -32,16 +32,16 @@
         </div>
         <div class="inputs_container">
           <label for="room_number">Room number</label>
-          <input type="number" id="room_number" name="Room Number"/>
+          <input type="number" id="room_number" name="Room Number" required/>
         </div>
         <div class="inputs_container">
           <label for="phone_number">Phone number</label>
-          <input type="tel" id="phone_number" name="Phone Number"/>
+          <input type="tel" id="phone_number" name="Phone Number" required/>
         </div>
         
         <div class="inputs_container">
           <label for="number_of_sweets">Number of sweets</label>
-          <input type="number" id="number_of_sweets" name="number of sweets"/>
+          <input type="number" id="number_of_sweets" name="number of sweets" required/>
         </div>
         
         <button type="submit">Place Order</button>
